@@ -8,7 +8,7 @@ The scripts were developed using:
 
 - Python 3.12.9
 - 3D Slicer 5.8.1 (embedded Python 3.9.10)
-- QuPath 0.6
+- QuPath 0.6.0
 - R 4.5.1
 
 ## Repository Structure
@@ -50,7 +50,7 @@ Contents include:
 - flowCore-based repair of acquisition time channels in FCS files with interrupted acquisitions, enabling subsequent quality-control analysis using FlowAI (R)
 - Heatmap generation (Python)
 
-### 05_fdg_pet_analysis
+### 05_fdg_pet_mtv_tlg
 
 Scripts for FDG PET analysis.
 
@@ -58,7 +58,7 @@ Contents include:
 
 - MTV and TLG calculation
 
-### 06_hpmrs_visualization
+### 06_hpmrs_spectral_visualization
 
 Scripts for hyperpolarized MRS spectral visualization.
 
