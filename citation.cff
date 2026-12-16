@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and this repository."
+title: "ICIs-Sorafenib-Multimodal-Imaging: code for multimodal imaging assessment of ICI–sorafenib therapy response in TNBC"
+type: software
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/TheMartinslab/ICIs-Sorafenib-Multimodal-Imaging"
+authors:
+  - family-names: Li
+    given-names: Sixing
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+  # TODO: add the other people who wrote the code, in the same format
